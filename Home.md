@@ -1,4 +1,6 @@
 Clients known to use layer-shell:
+
+* [gtk-layer-shell](https://github.com/wmww/gtk-layer-shell)
 * [mako](https://github.com/emersion/mako)
 * [oguri](https://github.com/vilhalmer/oguri)
 * [slurp](https://github.com/emersion/slurp)
