@@ -7,3 +7,4 @@ Clients known to use wlr-protocols:
 * [swaybg, swaylock, swaybar](https://github.com/swaywm/sway)
 * [Waybar](https://github.com/Alexays/Waybar)
 * [wlay](https://github.com/atx/wlay)
+* [wlr-randr](https://github.com/emersion/wlr-randr)
