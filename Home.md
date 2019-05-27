@@ -6,3 +6,4 @@ Clients known to use layer-shell:
 * [slurp](https://github.com/emersion/slurp)
 * [swaybg, swaylock, swaybar](https://github.com/swaywm/sway)
 * [Waybar](https://github.com/Alexays/Waybar)
+* [wlay](https://github.com/atx/wlay)
