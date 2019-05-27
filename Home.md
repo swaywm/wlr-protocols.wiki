@@ -1,4 +1,4 @@
-Clients known to use layer-shell:
+Clients known to use wlr-protocols:
 
 * [gtk-layer-shell](https://github.com/wmww/gtk-layer-shell)
 * [mako](https://github.com/emersion/mako)
