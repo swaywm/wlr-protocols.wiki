@@ -13,3 +13,8 @@ Clients known to use wlr-protocols:
 * [wlay](https://github.com/atx/wlay)
 * [wlr-randr](https://github.com/emersion/wlr-randr)
 * [wlrobs](https://hg.sr.ht/~scoopta/wlrobs)
+
+Compositors known to use wlr-protocols:
+
+* Many wlroots-based compositors (see https://github.com/swaywm/wlroots/wiki/Projects-which-use-wlroots)
+* Mir implements layer-shell
