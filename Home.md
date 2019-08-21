@@ -3,6 +3,7 @@ Clients known to use wlr-protocols:
 * [gtk-layer-shell](https://github.com/wmww/gtk-layer-shell)
 * [kanshi](https://github.com/emersion/kanshi)
 * [mako](https://github.com/emersion/mako)
+* [mauncher](https://github.com/mortie/mauncher)
 * [oguri](https://github.com/vilhalmer/oguri)
 * [slurp](https://github.com/emersion/slurp)
 * [swaybar](https://github.com/swaywm/sway)
