@@ -14,6 +14,7 @@ Clients known to use wlr-protocols:
 * [wlay](https://github.com/atx/wlay)
 * [wlr-randr](https://github.com/emersion/wlr-randr)
 * [wlrobs](https://hg.sr.ht/~scoopta/wlrobs)
+* [wob](https://github.com/francma/wob)
 * [wofi](https://hg.sr.ht/~scoopta/wofi)
 
 Compositors known to use wlr-protocols:
