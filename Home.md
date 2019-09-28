@@ -12,6 +12,7 @@ Clients known to use wlr-protocols:
 * [Waybar](https://github.com/Alexays/Waybar)
 * [wdisplays](https://github.com/cyclopsian/wdisplays)
 * [wlay](https://github.com/atx/wlay)
+* [wldash](https://github.com/kennylevinsen/wldash)
 * [wlr-randr](https://github.com/emersion/wlr-randr)
 * [wlrobs](https://hg.sr.ht/~scoopta/wlrobs)
 * [wob](https://github.com/francma/wob)
