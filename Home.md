@@ -11,6 +11,7 @@ Clients known to use wlr-protocols:
 * [swaybg](https://github.com/swaywm/swaybg)
 * [swaylock](https://github.com/swaywm/swaylock)
 * [Waybar](https://github.com/Alexays/Waybar)
+* [wayvnc](https://github.com/any1/wayvnc)
 * [wdisplays](https://github.com/cyclopsian/wdisplays)
 * [wlay](https://github.com/atx/wlay)
 * [wldash](https://github.com/kennylevinsen/wldash)
