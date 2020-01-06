@@ -7,6 +7,7 @@ Clients known to use wlr-protocols:
 * [mauncher](https://github.com/mortie/mauncher)
 * [oguri](https://github.com/vilhalmer/oguri)
 * [slurp](https://github.com/emersion/slurp)
+* [swappy](https://github.com/jtheoof/swappy)
 * [swaybar](https://github.com/swaywm/sway)
 * [swaybg](https://github.com/swaywm/swaybg)
 * [swaylock](https://github.com/swaywm/swaylock)
