@@ -3,6 +3,7 @@ Clients known to use wlr-protocols:
 * [gtk-layer-shell](https://github.com/wmww/gtk-layer-shell)
 * [kanshi](https://github.com/emersion/kanshi)
 * [LavaLauncher](https://git.sr.ht/~leon_plickat/lavalauncher)
+* [Liri](https://github.com/lirios)
 * [mako](https://github.com/emersion/mako)
 * [mauncher](https://github.com/mortie/mauncher)
 * [oguri](https://github.com/vilhalmer/oguri)
@@ -33,4 +34,3 @@ Compositors known to use wlr-protocols:
 * Many wlroots-based compositors (see https://github.com/swaywm/wlroots/wiki/Projects-which-use-wlroots)
 * Mir implements layer-shell
 * Weston with [Weston Extra Dip](https://github.com/myfreeweb/weston-extra-dip)
-* [Liri shell](https://github.com/lirios/shell)
