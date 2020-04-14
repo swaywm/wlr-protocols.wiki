@@ -33,4 +33,4 @@ Compositors known to use wlr-protocols:
 * Many wlroots-based compositors (see https://github.com/swaywm/wlroots/wiki/Projects-which-use-wlroots)
 * Mir implements layer-shell
 * Weston with [Weston Extra Dip](https://github.com/myfreeweb/weston-extra-dip)
-* [LiriOS shell](https://github.com/lirios/shell)
+* [Liri shell](https://github.com/lirios/shell)
