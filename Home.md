@@ -30,6 +30,7 @@ Clients known to use wlr-protocols:
 * [wob](https://github.com/francma/wob)
 * [wofi](https://hg.sr.ht/~scoopta/wofi)
 * [wshowkeys](https://git.sr.ht/~sircmpwn/wshowkeys)
+* [wtype](https://github.com/atx/wtype)
 
 Compositors known to use wlr-protocols:
 
