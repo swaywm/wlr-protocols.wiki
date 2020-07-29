@@ -27,6 +27,7 @@ Clients known to use wlr-protocols:
 * [wlogout](https://github.com/ArtsyMacaw/wlogout)
 * [wlr-brightness](https://github.com/mherzberg/wlr-brightness)
 * [wlr-randr](https://github.com/emersion/wlr-randr)
+* [wlrctl](https://git.sr.ht/~brocellous/wlrctl)
 * [wlrobs](https://hg.sr.ht/~scoopta/wlrobs)
 * [wluma](https://github.com/maximbaz/wluma)
 * [wob](https://github.com/francma/wob)
