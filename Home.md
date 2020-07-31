@@ -7,6 +7,7 @@ Clients known to use wlr-protocols:
 * [mako](https://github.com/emersion/mako)
 * [mauncher](https://github.com/mortie/mauncher)
 * [oguri](https://github.com/vilhalmer/oguri)
+* [qt-video-wlr](https://github.com/xdavidwu/qt-video-wlr)
 * [slurp](https://github.com/emersion/slurp)
 * [swappy](https://github.com/jtheoof/swappy)
 * [swaybar](https://github.com/swaywm/sway)
