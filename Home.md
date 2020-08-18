@@ -6,6 +6,7 @@ Clients known to use wlr-protocols:
 * [Liri](https://github.com/lirios)
 * [mako](https://github.com/emersion/mako)
 * [mauncher](https://github.com/mortie/mauncher)
+* [mpvpaper](https://github.com/GhostNaN/mpvpaper)
 * [oguri](https://github.com/vilhalmer/oguri)
 * [qt-video-wlr](https://github.com/xdavidwu/qt-video-wlr)
 * [slurp](https://github.com/emersion/slurp)
