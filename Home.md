@@ -32,6 +32,7 @@ Clients known to use wlr-protocols:
 * [wlr-sunclock](https://github.com/sentriz/wlr-sunclock)
 * [wlrctl](https://git.sr.ht/~brocellous/wlrctl)
 * [wlrobs](https://hg.sr.ht/~scoopta/wlrobs)
+* [wlsunset](https://git.sr.ht/~kennylevinsen/wlsunset)
 * [wluma](https://github.com/maximbaz/wluma)
 * [wob](https://github.com/francma/wob)
 * [wofi](https://hg.sr.ht/~scoopta/wofi)
