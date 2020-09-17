@@ -41,6 +41,8 @@ Clients known to use wlr-protocols:
 
 Compositors known to use wlr-protocols:
 
+* KWin implements layer-shell and data-control
+* KWinFT implements output-management
 * Many wlroots-based compositors (see https://github.com/swaywm/wlroots/wiki/Projects-which-use-wlroots)
 * Mir implements layer-shell
 * Weston with [Weston Extra Dip](https://github.com/myfreeweb/weston-extra-dip)
