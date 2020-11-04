@@ -9,6 +9,7 @@ Clients known to use wlr-protocols:
 * [mpvpaper](https://github.com/GhostNaN/mpvpaper)
 * [oguri](https://github.com/vilhalmer/oguri)
 * [qt-video-wlr](https://github.com/xdavidwu/qt-video-wlr)
+* [rootbar](https://hg.sr.ht/~scoopta/rootbar)
 * [slurp](https://github.com/emersion/slurp)
 * [swappy](https://github.com/jtheoof/swappy)
 * [swaybar](https://github.com/swaywm/sway)
