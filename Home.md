@@ -1,5 +1,6 @@
 Clients known to use wlr-protocols:
 
+* [GLPaper](https://hg.sr.ht/~scoopta/glpaper)
 * [gtk-layer-shell](https://github.com/wmww/gtk-layer-shell)
 * [kanshi](https://github.com/emersion/kanshi)
 * [LavaLauncher](https://git.sr.ht/~leon_plickat/lavalauncher)
@@ -15,6 +16,7 @@ Clients known to use wlr-protocols:
 * [swaybar](https://github.com/swaywm/sway)
 * [swaybg](https://github.com/swaywm/swaybg)
 * [swaylock](https://github.com/swaywm/swaylock)
+* [Taiga](https://hg.sr.ht/~scoopta/taiga)
 * [txproto](https://github.com/cyanreg/txproto)
 * [Waybar](https://github.com/Alexays/Waybar)
 * [waylock](https://github.com/ifreund/waylock)
