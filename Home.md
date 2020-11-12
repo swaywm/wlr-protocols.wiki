@@ -30,6 +30,7 @@ Clients known to use wlr-protocols:
 * [wldash](https://github.com/kennylevinsen/wldash)
 * [wlhangul](https://github.com/emersion/wlhangul)
 * [wlogout](https://github.com/ArtsyMacaw/wlogout)
+* [wlpinyin](https://github.com/xhebox/wlpinyin)
 * [wlr-brightness](https://github.com/mherzberg/wlr-brightness)
 * [wlr-randr](https://github.com/emersion/wlr-randr)
 * [wlr-sunclock](https://github.com/sentriz/wlr-sunclock)
