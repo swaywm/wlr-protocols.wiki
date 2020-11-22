@@ -25,6 +25,7 @@ Clients known to use wlr-protocols:
 * [wdisplays](https://github.com/cyclopsian/wdisplays)
 * [wdomirror](https://github.com/progandy/wdomirror)
 * [wl-gammactl](https://github.com/mischw/wl-gammactl)
+* [wlanthy](https://github.com/st3r4g/wlanthy)
 * [wlay](https://github.com/atx/wlay)
 * [wlchewing](https://github.com/xdavidwu/wlchewing)
 * [wldash](https://github.com/kennylevinsen/wldash)
