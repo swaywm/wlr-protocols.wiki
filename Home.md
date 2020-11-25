@@ -28,6 +28,7 @@ Clients known to use wlr-protocols:
 * [wlanthy](https://github.com/st3r4g/wlanthy)
 * [wlay](https://github.com/atx/wlay)
 * [wlchewing](https://github.com/xdavidwu/wlchewing)
+* [wlclock](https://git.sr.ht/~leon_plickat/wlclock)
 * [wldash](https://github.com/kennylevinsen/wldash)
 * [wlhangul](https://github.com/emersion/wlhangul)
 * [wlogout](https://github.com/ArtsyMacaw/wlogout)
