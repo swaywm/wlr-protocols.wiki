@@ -19,6 +19,7 @@ Clients known to use wlr-protocols:
 * [Taiga](https://hg.sr.ht/~scoopta/taiga)
 * [txproto](https://github.com/cyanreg/txproto)
 * [Waybar](https://github.com/Alexays/Waybar)
+* [Wayherb](https://github.com/muevoid/Wayherb)
 * [waylock](https://github.com/ifreund/waylock)
 * [waynergy](https://github.com/r-c-f/waynergy)
 * [wayvnc](https://github.com/any1/wayvnc)
