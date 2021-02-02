@@ -8,6 +8,7 @@ Clients known to use wlr-protocols:
 * [mako](https://github.com/emersion/mako)
 * [mauncher](https://github.com/mortie/mauncher)
 * [mpvpaper](https://github.com/GhostNaN/mpvpaper)
+* [nwg-panel](https://github.com/nwg-piotr/nwg-panel)
 * [oguri](https://github.com/vilhalmer/oguri)
 * [qt-video-wlr](https://github.com/xdavidwu/qt-video-wlr)
 * [rootbar](https://hg.sr.ht/~scoopta/rootbar)
