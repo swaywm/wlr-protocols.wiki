@@ -2,6 +2,7 @@ Clients known to use wlr-protocols:
 
 * [GLPaper](https://hg.sr.ht/~scoopta/glpaper)
 * [gtk-layer-shell](https://github.com/wmww/gtk-layer-shell)
+* [hybridbar](https://github.com/hcsubser/hybridbar)
 * [kanshi](https://github.com/emersion/kanshi)
 * [LavaLauncher](https://git.sr.ht/~leon_plickat/lavalauncher)
 * [Liri](https://github.com/lirios)
