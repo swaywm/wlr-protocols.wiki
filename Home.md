@@ -18,6 +18,7 @@ Clients known to use wlr-protocols:
 * [swaybar](https://github.com/swaywm/sway)
 * [swaybg](https://github.com/swaywm/swaybg)
 * [swaylock](https://github.com/swaywm/swaylock)
+* [SwayNotificationCenter](https://github.com/ErikReider/SwayNotificationCenter)
 * [Taiga](https://hg.sr.ht/~scoopta/taiga)
 * [txproto](https://github.com/cyanreg/txproto)
 * [wapanel](https://github.com/Firstbober/wapanel)
